@@ -2021,30 +2021,184 @@
     "2026-10-11": {
       "date": "2026-10-11",
       "sources": {
-        "codex": 18251725
+        "codex": 24650316
       },
       "models": {
-        "gpt-6.1-sol": 17726796,
-        "unknown": 524929
+        "gpt-6.1-sol": 24095883,
+        "unknown": 554433
       },
       "sessions": 8,
-      "turns": 180,
-      "input_tokens": 18133096,
-      "output_tokens": 118629,
-      "cache_read_tokens": 16684672,
+      "turns": 246,
+      "input_tokens": 24499273,
+      "output_tokens": 151043,
+      "cache_read_tokens": 22912384,
       "cache_write_tokens": 0,
-      "total_tokens": 18251725
+      "total_tokens": 24650316
+    },
+    "2026-10-12": {
+      "date": "2026-10-12",
+      "sources": {
+        "codex": 46435826
+      },
+      "models": {
+        "gpt-6.1-sol": 42883173,
+        "unknown": 3552653
+      },
+      "sessions": 2,
+      "turns": 301,
+      "input_tokens": 46250693,
+      "output_tokens": 185133,
+      "cache_read_tokens": 44559744,
+      "cache_write_tokens": 0,
+      "total_tokens": 46435826
+    },
+    "2026-10-13": {
+      "date": "2026-10-13",
+      "sources": {
+        "codex": 93311429
+      },
+      "models": {
+        "codex-auto-review": 1275376,
+        "gpt-6.1-sol": 90623630,
+        "unknown": 1412423
+      },
+      "sessions": 11,
+      "turns": 584,
+      "input_tokens": 92685565,
+      "output_tokens": 625864,
+      "cache_read_tokens": 88774400,
+      "cache_write_tokens": 0,
+      "total_tokens": 93311429
+    },
+    "2026-10-14": {
+      "date": "2026-10-14",
+      "sources": {
+        "codex": 26849015
+      },
+      "models": {
+        "codex-auto-review": 113623,
+        "deepseek-flash": 13479346,
+        "gpt-6.1-sol": 13256046
+      },
+      "sessions": 9,
+      "turns": 248,
+      "input_tokens": 26668850,
+      "output_tokens": 180165,
+      "cache_read_tokens": 25910016,
+      "cache_write_tokens": 0,
+      "total_tokens": 26849015
+    },
+    "2026-10-15": {
+      "date": "2026-10-15",
+      "sources": {
+        "codex": 13886822
+      },
+      "models": {
+        "codex-auto-review": 230613,
+        "gpt-6.1-sol": 13656209
+      },
+      "sessions": 5,
+      "turns": 84,
+      "input_tokens": 13803562,
+      "output_tokens": 83260,
+      "cache_read_tokens": 12975360,
+      "cache_write_tokens": 0,
+      "total_tokens": 13886822
+    },
+    "2026-10-16": {
+      "date": "2026-10-16",
+      "sources": {
+        "codex": 29983784
+      },
+      "models": {
+        "codex-auto-review": 131387,
+        "gpt-6.1-sol": 29852397
+      },
+      "sessions": 5,
+      "turns": 172,
+      "input_tokens": 29831585,
+      "output_tokens": 152199,
+      "cache_read_tokens": 28621056,
+      "cache_write_tokens": 0,
+      "total_tokens": 29983784
+    },
+    "2026-10-18": {
+      "date": "2026-10-18",
+      "sources": {
+        "codex": 19605468
+      },
+      "models": {
+        "gpt-6.1-sol": 19605468
+      },
+      "sessions": 1,
+      "turns": 97,
+      "input_tokens": 19508054,
+      "output_tokens": 97414,
+      "cache_read_tokens": 18811264,
+      "cache_write_tokens": 0,
+      "total_tokens": 19605468
+    },
+    "2026-10-19": {
+      "date": "2026-10-19",
+      "sources": {
+        "codex": 49907243
+      },
+      "models": {
+        "codex-auto-review": 1731503,
+        "gpt-6.1-sol": 48175740
+      },
+      "sessions": 8,
+      "turns": 289,
+      "input_tokens": 49613285,
+      "output_tokens": 293958,
+      "cache_read_tokens": 47784704,
+      "cache_write_tokens": 0,
+      "total_tokens": 49907243
+    },
+    "2026-10-20": {
+      "date": "2026-10-20",
+      "sources": {
+        "codex": 88110772
+      },
+      "models": {
+        "codex-auto-review": 8454723,
+        "gpt-6.1-sol": 79656049
+      },
+      "sessions": 4,
+      "turns": 430,
+      "input_tokens": 87864385,
+      "output_tokens": 246387,
+      "cache_read_tokens": 84537472,
+      "cache_write_tokens": 0,
+      "total_tokens": 88110772
+    },
+    "2026-10-21": {
+      "date": "2026-10-21",
+      "sources": {
+        "codex": 1735869
+      },
+      "models": {
+        "codex-auto-review": 245559,
+        "gpt-6.1-sol": 1490310
+      },
+      "sessions": 2,
+      "turns": 12,
+      "input_tokens": 1731282,
+      "output_tokens": 4587,
+      "cache_read_tokens": 1271552,
+      "cache_write_tokens": 0,
+      "total_tokens": 1735869
     }
   },
   "summary": {
-    "total_tokens": 12454759548,
-    "input_tokens": 6829853240,
-    "output_tokens": 52486841,
-    "cache_read_tokens": 10103214264,
+    "total_tokens": 12830984367,
+    "input_tokens": 7204176678,
+    "output_tokens": 54388222,
+    "cache_read_tokens": 10462687544,
     "cache_write_tokens": 69099497,
-    "active_days": 111,
-    "sessions": 843,
-    "turns": 79000,
+    "active_days": 120,
+    "sessions": 890,
+    "turns": 81283,
     "top_models": [
       [
         "gpt-5.6-sol",
@@ -2063,16 +2217,16 @@
         749403545
       ],
       [
+        "gpt-6.1-sol",
+        649331465
+      ],
+      [
         "deepseek-v4-flash",
         494197635
       ],
       [
         "deepseek-flash",
-        316297164
-      ],
-      [
-        "gpt-6.1-sol",
-        303763356
+        329776510
       ],
       [
         "gpt-5.5",
@@ -2100,7 +2254,7 @@
       ],
       [
         "codex-auto-review",
-        34858533
+        47041317
       ],
       [
         "gpt-5.6-terra",
@@ -2108,7 +2262,7 @@
       ],
       [
         "unknown",
-        16719836
+        21714416
       ],
       [
         "glm-5.2[1m]",
@@ -2142,7 +2296,7 @@
     "top_providers": [
       [
         "openai",
-        5032943690
+        5390694583
       ],
       [
         "claude-code",
@@ -2150,7 +2304,7 @@
       ],
       [
         "deepseek",
-        561903517
+        575382863
       ],
       [
         "yuanheng",
@@ -2165,68 +2319,68 @@
         244381160
       ],
       [
-        "qwen-token-plan-cn",
-        21334555
+        "codex",
+        21714416
       ],
       [
-        "codex",
-        16719836
+        "qwen-token-plan-cn",
+        21334555
       ]
     ],
     "sources": {
-      "codex": 6166703028,
+      "codex": 6542927847,
       "claude-code": 6000923356,
       "dsh": 287133164
     },
     "first_date": "2026-06-12",
-    "last_date": "2026-10-11",
+    "last_date": "2026-10-21",
     "hours": [
-      516,
+      534,
       226,
       84,
       46,
       62,
       56,
       46,
-      78,
+      82,
       450,
-      2199,
-      5125,
-      6975,
-      5963,
-      4800,
-      5324,
-      6378,
-      4767,
-      6257,
-      4612,
-      10190,
-      5319,
-      4442,
-      3545,
-      1540
+      2308,
+      5423,
+      7200,
+      6129,
+      4853,
+      5378,
+      6497,
+      4894,
+      6417,
+      4809,
+      10396,
+      5568,
+      4563,
+      3686,
+      1576
     ],
     "weekdays": [
-      18697,
-      11176,
-      16470,
-      7889,
-      11113,
+      19287,
+      12190,
+      16730,
+      7973,
+      11285,
       6297,
-      7358
+      7521
     ],
     "models_by_source": {
       "codex": {
         "gpt-5.6-sol": 4810116883,
-        "deepseek-flash": 316297164,
-        "gpt-6.1-sol": 303763356,
+        "gpt-6.1-sol": 649331465,
+        "deepseek-flash": 329776510,
         "deepseek-v4-flash": 245585836,
         "gpt-5.5": 176584150,
         "gpt-5.6-luna": 173930235,
         "gpt-6-astra": 65298323,
-        "codex-auto-review": 34858533,
+        "codex-auto-review": 47041317,
         "gpt-5.6-terra": 23490403,
-        "unknown": 16719836,
+        "unknown": 21714416,
         "gpt-6-sol": 37792,
         "deepseek-v4-pro": 20517
       },
@@ -2443,7 +2597,16 @@
       "2026-10-08": 22,
       "2026-10-09": 13,
       "2026-10-10": 78,
-      "2026-10-11": 39
+      "2026-10-11": 52,
+      "2026-10-12": 55,
+      "2026-10-13": 81,
+      "2026-10-14": 31,
+      "2026-10-15": 4,
+      "2026-10-16": 12,
+      "2026-10-18": 14,
+      "2026-10-19": 17,
+      "2026-10-20": 18,
+      "2026-10-21": 2
     },
     "prompt_calendar_by_source": {
       "claude-code": {
@@ -2700,7 +2863,16 @@
         "2026-10-08": 22,
         "2026-10-09": 13,
         "2026-10-10": 78,
-        "2026-10-11": 39
+        "2026-10-11": 52,
+        "2026-10-12": 55,
+        "2026-10-13": 81,
+        "2026-10-14": 31,
+        "2026-10-15": 4,
+        "2026-10-16": 12,
+        "2026-10-18": 14,
+        "2026-10-19": 17,
+        "2026-10-20": 18,
+        "2026-10-21": 2
       },
       "dsh": {
         "2026-08-19": 90,
@@ -2709,10 +2881,10 @@
         "2026-08-28": 9
       }
     },
-    "prompt_total": 5680,
+    "prompt_total": 5927,
     "prompt_sources": {
       "claude-code": 3323,
-      "codex": 2234,
+      "codex": 2481,
       "dsh": 123
     },
     "prompt_first": "2025-09-30",
@@ -2725,7 +2897,7 @@
       {
         "key": "calendar-2026-09",
         "start": "2026-09-30",
-        "end": "2026-10-11"
+        "end": "2026-10-21"
       }
     ]
   }
