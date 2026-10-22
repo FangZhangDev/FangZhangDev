@@ -2175,30 +2175,47 @@
     "2026-10-21": {
       "date": "2026-10-21",
       "sources": {
-        "codex": 1735869
+        "codex": 28199557
       },
       "models": {
-        "codex-auto-review": 245559,
-        "gpt-6.1-sol": 1490310
+        "codex-auto-review": 480928,
+        "gpt-6.1-sol": 27718629
       },
-      "sessions": 2,
-      "turns": 12,
-      "input_tokens": 1731282,
-      "output_tokens": 4587,
-      "cache_read_tokens": 1271552,
+      "sessions": 9,
+      "turns": 179,
+      "input_tokens": 28021352,
+      "output_tokens": 178205,
+      "cache_read_tokens": 26071936,
       "cache_write_tokens": 0,
-      "total_tokens": 1735869
+      "total_tokens": 28199557
+    },
+    "2026-10-22": {
+      "date": "2026-10-22",
+      "sources": {
+        "codex": 10692858
+      },
+      "models": {
+        "codex-auto-review": 402532,
+        "gpt-6.1-sol": 10290326
+      },
+      "sessions": 5,
+      "turns": 77,
+      "input_tokens": 10606916,
+      "output_tokens": 85942,
+      "cache_read_tokens": 10252672,
+      "cache_write_tokens": 0,
+      "total_tokens": 10692858
     }
   },
   "summary": {
-    "total_tokens": 12830984367,
-    "input_tokens": 7204176678,
-    "output_tokens": 54388222,
-    "cache_read_tokens": 10462687544,
+    "total_tokens": 12868140913,
+    "input_tokens": 7241073664,
+    "output_tokens": 54647782,
+    "cache_read_tokens": 10497740600,
     "cache_write_tokens": 69099497,
-    "active_days": 120,
-    "sessions": 890,
-    "turns": 81283,
+    "active_days": 121,
+    "sessions": 902,
+    "turns": 81527,
     "top_models": [
       [
         "gpt-5.6-sol",
@@ -2218,7 +2235,7 @@
       ],
       [
         "gpt-6.1-sol",
-        649331465
+        685850110
       ],
       [
         "deepseek-v4-flash",
@@ -2254,7 +2271,7 @@
       ],
       [
         "codex-auto-review",
-        47041317
+        47679218
       ],
       [
         "gpt-5.6-terra",
@@ -2296,7 +2313,7 @@
     "top_providers": [
       [
         "openai",
-        5390694583
+        5427851129
       ],
       [
         "claude-code",
@@ -2328,12 +2345,12 @@
       ]
     ],
     "sources": {
-      "codex": 6542927847,
+      "codex": 6580084393,
       "claude-code": 6000923356,
       "dsh": 287133164
     },
     "first_date": "2026-06-12",
-    "last_date": "2026-10-21",
+    "last_date": "2026-10-22",
     "hours": [
       534,
       226,
@@ -2347,24 +2364,24 @@
       2308,
       5423,
       7200,
-      6129,
-      4853,
-      5378,
-      6497,
-      4894,
+      6145,
+      4974,
+      5408,
+      6551,
+      4913,
       6417,
       4809,
       10396,
       5568,
-      4563,
+      4567,
       3686,
       1576
     ],
     "weekdays": [
       19287,
       12190,
-      16730,
-      7973,
+      16897,
+      8050,
       11285,
       6297,
       7521
@@ -2372,13 +2389,13 @@
     "models_by_source": {
       "codex": {
         "gpt-5.6-sol": 4810116883,
-        "gpt-6.1-sol": 649331465,
+        "gpt-6.1-sol": 685850110,
         "deepseek-flash": 329776510,
         "deepseek-v4-flash": 245585836,
         "gpt-5.5": 176584150,
         "gpt-5.6-luna": 173930235,
         "gpt-6-astra": 65298323,
-        "codex-auto-review": 47041317,
+        "codex-auto-review": 47679218,
         "gpt-5.6-terra": 23490403,
         "unknown": 21714416,
         "gpt-6-sol": 37792,
@@ -2606,7 +2623,8 @@
       "2026-10-18": 14,
       "2026-10-19": 17,
       "2026-10-20": 18,
-      "2026-10-21": 2
+      "2026-10-21": 26,
+      "2026-10-22": 5
     },
     "prompt_calendar_by_source": {
       "claude-code": {
@@ -2872,7 +2890,8 @@
         "2026-10-18": 14,
         "2026-10-19": 17,
         "2026-10-20": 18,
-        "2026-10-21": 2
+        "2026-10-21": 26,
+        "2026-10-22": 5
       },
       "dsh": {
         "2026-08-19": 90,
@@ -2881,10 +2900,10 @@
         "2026-08-28": 9
       }
     },
-    "prompt_total": 5927,
+    "prompt_total": 5956,
     "prompt_sources": {
       "claude-code": 3323,
-      "codex": 2481,
+      "codex": 2510,
       "dsh": 123
     },
     "prompt_first": "2025-09-30",
@@ -2897,7 +2916,7 @@
       {
         "key": "calendar-2026-09",
         "start": "2026-09-30",
-        "end": "2026-10-21"
+        "end": "2026-10-22"
       }
     ]
   }
