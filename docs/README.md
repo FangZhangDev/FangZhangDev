@@ -16,6 +16,11 @@ public-safe profile:
 - an incremental SQLite cache so recurring updates do not reparse unchanged files;
 - an offline HTML report with a theme toggle and per-tool filter buttons.
 
+The profile prompt calendar always displays the most recent 365 days, including days with no
+activity, so its grid stays full-width across usage anniversaries. Completed years anchored to
+the first recorded prompt remain available under **Earlier years**. The rolling view and the
+historical cards can overlap; each card counts only the date range printed in its title.
+
 The collector reads local logs but never publishes prompts, source paths, credentials, raw
 transcripts, or repository names. Only aggregated usage facts reach `data/daily.jsonl` and
 `dist/`.

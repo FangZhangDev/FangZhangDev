@@ -463,7 +463,8 @@ def card_calendar(summary: dict[str, Any], end_date: date, theme: Theme,
     标题必须写清覆盖哪些工具和哪段日期，否则读者无从判断这个数是全量、某个工具，
     还是某一个档案年的。
 
-    window 给定时只画这一段（用于往年那几张）；不给就画包含 end_date 的当前段。
+    window 给定时只画这一段（用于往年那几张）；不给就画最近 365 天。
+    主页保持完整的年度网格，避免使用周年刚过时只剩几列，历史年仍单独归档。
     """
     calendar = summary.get("prompt_calendar") or {}
     if not calendar:
@@ -471,9 +472,7 @@ def card_calendar(summary: dict[str, Any], end_date: date, theme: Theme,
 
     scope = " + ".join(summary.get("prompt_sources") or {}) or "all tools"
     ramp = ramp_for(PRIMARY_RAMP, theme)
-    span_start, span_end = window or profile_years(
-        date.fromisoformat(min(calendar)), end_date
-    )[-1]
+    span_start, span_end = window or (end_date - timedelta(days=364), end_date)
 
     uid = f"k{theme.name}{span_start.year}{span_start.month:02d}"
     width, height = CARD_WIDTH, 192
@@ -481,7 +480,8 @@ def card_calendar(summary: dict[str, Any], end_date: date, theme: Theme,
 
     start = span_start - timedelta(days=(span_start.weekday() + 1) % 7)  # 对齐到周日
     days = (span_end - start).days + 1
-    values = [calendar.get((start + timedelta(days=i)).isoformat(), 0) for i in range(days)]
+    values = [calendar.get(day.isoformat(), 0) if day >= span_start else 0
+              for day in (start + timedelta(days=i) for i in range(days))]
     # 统计只算档案年区间内的日子，别把周日对齐补进来的那几天算进去
     inside = [v for d, v in ((start + timedelta(days=i), values[i]) for i in range(days))
               if d >= span_start]
@@ -491,22 +491,23 @@ def card_calendar(summary: dict[str, Any], end_date: date, theme: Theme,
            frame(width, height, theme)]
     out.append(
         f'<text class="h" x="16" y="30">{total:,} prompts '
-        f'&#183; {esc(span_start.isoformat())} → {esc(span_end.isoformat())}</text>'
+        f'&#183; {active} active days</text>'
     )
     out.append(
         f'<text class="sub" x="{width - 16}" y="30" text-anchor="end">'
-        f'{esc(scope)} · {active} active days</text>'
+        f'{esc(span_start.isoformat())} → {esc(span_end.isoformat())}</text>'
     )
 
-    grid, grid_left, grid_right = grid_block(values, start, span_end, uid, ramp, width, top)
+    grid, _, _ = grid_block(values, start, span_end, uid, ramp, width, top)
     out.append(grid)
 
     foot_y = top + 7 * PITCH + 22
     out.append(
-        f'<text class="foot" x="{grid_left}" y="{foot_y}">'
-        f'Prompts you sent, any model · timestamps only, no content read</text>'
+        f'<text class="foot" x="16" y="{foot_y}">'
+        f'Prompts sent · {esc(scope)} · any model</text>'
     )
-    out.append(legend(grid_right - 152, foot_y, ramp))
+    # 页脚按卡片边缘定位；短历史或指定短窗口也不会把图例挤到说明文字上。
+    out.append(legend(width - 168, foot_y, ramp))
     return "".join(out) + "</svg>"
 
 
@@ -817,8 +818,7 @@ def build_cards(daily: dict[str, dict[str, Any]], summary: dict[str, Any],
     )
     tools = sorted(summary.get("sources", {}))
 
-    # 提示日历按「档案年」切段：当前段上主页，往年的进 README 的折叠区。
-    # 不切的话网格每周多一列，880 宽的卡片撑到第 56 列就画到视口外面去了。
+    # 主页固定展示最近 365 天；完整的历史档案年保留在折叠区。
     calendar_days = summary.get("prompt_calendar") or {}
     spans = (profile_years(date.fromisoformat(min(calendar_days)), end_date)
              if calendar_days else [])
@@ -832,9 +832,10 @@ def build_cards(daily: dict[str, dict[str, Any]], summary: dict[str, Any],
         cards[f"heatmap-{theme.name}"] = card_heatmap(
             daily, end_date, window_days, summary, theme
         )
-        for index, span in enumerate(spans):
-            # 最后一段是「当前档案年」，占主页那张 calendar；其余按年份命名
-            name = "calendar" if index == len(spans) - 1 else calendar_key(span[0])
+        if calendar_days:
+            cards[f"calendar-{theme.name}"] = card_calendar(summary, end_date, theme)
+        for span in spans[:-1]:
+            name = calendar_key(span[0])
             cards[f"{name}-{theme.name}"] = card_calendar(
                 summary, end_date, theme, window=span
             )
